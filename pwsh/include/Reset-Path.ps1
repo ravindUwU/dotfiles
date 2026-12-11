@@ -5,9 +5,9 @@
 function Reset-Path {
 	# https://stackoverflow.com/a/31845512
 
-	$env:PATH = `
-		[System.Environment]::GetEnvironmentVariable('PATH', [System.EnvironmentVariableTarget]::User) `
-		+ ';' + [System.Environment]::GetEnvironmentVariable('PATH', [System.EnvironmentVariableTarget]::Machine)
+	$userPath = [System.Environment]::GetEnvironmentVariable('PATH', [System.EnvironmentVariableTarget]::User).Trim(';')
+	$machinePath = [System.Environment]::GetEnvironmentVariable('PATH', [System.EnvironmentVariableTarget]::Machine).Trim(';')
+	$env:PATH = "$userPath;$machinePath"
 }
 
 & ((Get-Command 'Export-DotfilesFunction' -ErrorAction Ignore) ?? {}) 'Reset-Path'
