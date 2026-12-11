@@ -11,7 +11,7 @@
 accounts.google.com/gsi/*
 ##iframe[src^="https://accounts.google.com/gsi/iframe"]
 
-! Google AI slop
+! Google AI rubbish
 www.google.com##h1:has-text(/AI Overview/i):upward(div[jscontroller])
 www.google.com##span:has-text(People also ask):upward(div[jsname])
 www.google.com##promo-middle-slot
@@ -20,7 +20,7 @@ www.google.com##:matches-path(/^/$/) [role=dialog]
 www.google.com##button:has(span:has-text(AI Mode))
 www.google.com## [jscontroller][role="navigation"] a:has-text(AI Mode)
 
-! MDN AI slop
+! MDN AI rubbish
 developer.mozilla.org##.menu-link.top-level-entry:has-text('AI Help')
 developer.mozilla.org##.top-banner:has-text('AI Help')
 developer.mozilla.org##.submenu-item:has-text('AI Help'):upward(li)
@@ -34,17 +34,17 @@ stackoverflow.com###newsletter-ad
 stackoverflow.com###nav-askstack
 stackoverflow.com## aside[aria-label="Stack Overflow for Agents"]
 
-! Stack Exchange AI slop
+! Stack Exchange AI rubbish
 stackoverflow.com,stackexchange.com,superuser.com##.s-navigation li:has-text('OverflowAI')
 stackoverflow.com,stackexchange.com,superuser.com###announcement-banner:has-text('OverflowAI')
-stackoverflow.com,stackexchange.com,superuser.com###sidebar .s-sidebarwidget--item:has-text(/OverflowAI|OpenAI|([^\w]AI[^\w\-])/)
+stackoverflow.com,stackexchange.com,superuser.com###sidebar .s-sidebarwidget--item:has-text(/OverflowAI|OpenAI|([^\w]AI[^\w\-])|[Aa]gentic/)
 stackoverflow.com,stackexchange.com,superuser.com##.js-overflowai-cta
 stackoverflow.com## textarea[placeholder*="chat with AI"]:upward(2)
 stackoverflow.com## #content > div:has(svg.iconAnswerAI)
 stackoverflow.com## .js-inbox-notifications .inbox-item:has(.item-type:has-text(AI Assist))
 stackoverflow.com## ol.nav-links > li:has(> a[href*="agents.stackoverflow.com"])
 
-! GitHub AI slop
+! GitHub AI rubbish
 github.blog##.blog-header a:has-text('GitHub Copilot')
 github.blog##header a:has-text(Copilot)
 github.blog##header nav li > a:has-text(AI & ML):upward(li)
@@ -75,8 +75,10 @@ www.githubstatus.com## .component-container:has(.name:has-text(Copilot))
 github.com## button[data-testid="copilot-diff-explain-button"]
 github.com## button:has(svg.octicon-copilot)
 github.com## aside.feed-right-column div[class^="SidebarNudge"]:has-text(Copilot Day)
+github.com## nav[aria-label="Repository"] li:has(a[data-tab-item="agents"])
+github.com## ul[role="menu"] li:has(a[data-tab-item="agents"])
 
-! VS Code AI slop advertisements
+! VS Code AI rubbish advertisements
 code.visualstudio.com##.updates-banner:has(a[class^="copilot"])
 code.visualstudio.com##nav li:has(a[href^="/docs/copilot"])
 code.visualstudio.com##.hero-content .primary-buttons a[class*="copilot"]
@@ -91,8 +93,10 @@ code.visualstudio.com##.video-control
 code.visualstudio.com##a#nav-mcp:upward(li)
 code.visualstudio.com##.feature-card:has-text(/(AI )|( AI)|copilot/)
 code.visualstudio.com##.extensions a[class^="gallery"]:has-text(/copilot/i)
+code.visualstudio.com##:matches-path(/^/$/) #main-content > :not(#flow)
+code.visualstudio.com## nav li:has(> ul#extension-guides-ai-articles)
 
-! Microsoft AI slop
+! Microsoft AI rubbish
 learn.microsoft.com###banner-holder *[class*="banner"]:has-text(/([^\w]AI[^\w])|([Aa]rtificial [Ii]ntelligence)/)
 learn.microsoft.com##main .alert:has-text(Copilot)
 learn.microsoft.com###search-answer-title:has-text(AI Summary):upward(#search-answer)
@@ -114,7 +118,7 @@ onedrive.live.com## div[aria-label="Ask Copilot about your files"]
 onedrive.live.com## button[aria-label="Copilot actions"]
 onedrive.live.com## span:has-text(What can Copilot do):upward(.fui-FluentProvider)
 
-! StackBlitz AI slop
+! StackBlitz AI rubbish
 stackblitz.com##span[class^="OpenInBold"]:has-text(Open in bolt.new | AI):upward(button):upward(div)
 stackblitz.com##a[href^="https://bolt.new"]:upward(span[class*="_ViteConf"])
 stackblitz.com##div[class*="BoltAdBanner"]
@@ -123,7 +127,7 @@ stackblitz.com##footer[class^="SidebarLayout-footer"] div[class^="SidebarFooter-
 stackblitz.com##header a[href^="https://bolt.new"]
 stackblitz.com##header span[class^="_logoDivider_"]
 
-! Miscellaneous web AI slop
+! Miscellaneous web AI rubbish
 zed.dev##main > a[href="/ai"]
 zed.dev##main > a[href="/agentic"]
 zed.dev##nav a[href="/agentic"]:upward(li)
@@ -134,15 +138,20 @@ angular.dev##.docs-card:has-text( AI )
 angular.dev## a.explore-card[routerlink="/ai"]
 angular.dev## a.card[routerlink^="/ai/"]
 www.notion.com##dl:has(button[class^="toggleList_toggleButton__"][title="Expand Notion AI section"])
-
+docs.avaloniaui.net## nav button[aria-label^="Ask AI"]
+docs.astro.build## .sidebar-pane a[href*="build-with-ai"]:upward(li)
+www.jbhifi.com.au## header.site-header button:has-text(Ask JB):upward(div)
+github.com## ul[class^=prc-ActionList-GroupList] li:has-text(AI resources)
+stackoverflow.com## button.js-use-with-ai-button
 eslint.org##nav ul li a[href="/docs/latest/use/mcp"]:upward(li)
 eslint.org##.search li a[href*="/mcp"]:upward(li)
+mermaid.js.org## a:has-text(Try Mermaid Flow):upward(2)
 
 ! Remove "deploy ur app on v*rc*l trusted by companies like op*nai, ch*ck-f*l-a" box on the shadcn ui
 ! website. If anything, these are reasons NOT to use v*rc*l.
 ui.shadcn.com##a[href^="https://vercel.com/new"]:upward(.group)
 
-! YouTube ai slop, shorts, "playables", etc.
+! YouTube ai rubbish, shorts, "playables", etc.
 www.youtube.com##ytd-expandable-metadata-renderer[has-video-summary]
 www.youtube.com##tp-yt-app-drawer yt-formatted-string:has-text(Shorts):upward(ytd-guide-entry-renderer)
 www.youtube.com##span.ytd-reel-shelf-renderer:has-text(Shorts):upward(ytd-reel-shelf-renderer)
@@ -157,11 +166,16 @@ www.youtube.com###channel-info:has-text(Sky News Australia):upward(ytd-video-ren
 www.youtube.com##ytd-channel-name:has-text(Sky News Australia):upward(ytd-channel-renderer)
 www.youtube.com##ytd-channel-name:has-text(Sky News Australia):upward(ytd-grid-video-renderer)
 
-! Remove advertisements placed above the Bitwarden password generator.
+! Youtube rubbish part 2: dhh supporters
+www.youtube.com## ytd-video-renderer:has(#channel-info:has-text(/ThePrimeagen|The PrimeTime|TheVimeagen|TheStandupPod|NetworkChuck/))
+www.youtube.com## ytd-channel-renderer:has(ytd-channel-name:has-text(/ThePrimeagen|The PrimeTime|TheVimeagen|TheStandupPod|NetworkChuck/))
+
+! Remove advertisements placed above the Bitwarden password generator. Below the generator is fine;
+! above is problematic.
 bitwarden.com/password-generator###password-generator-hero
 bitwarden.com/password-generator###gm-5-star-user-ratings-validation
 
-! Remove stories about & adjacent to AI (ugh) from lobste.rs <3.
+! lobste.rs filters
 lobste.rs##.story:has(.tag_vibecoding)
 lobste.rs##.story:has(.tag_ai)
 lobste.rs## .story:has(a.domain[href="/domains/ladybird.org"])
@@ -170,47 +184,26 @@ lobste.rs## .story:has(a.domain[href="/domains/ladybird.org"])
 blog.angular.dev##h2:has-text(Sign up to discover human stories):upward(div[style="bottom: 0px;"])
 dev.to##.js-billboard-container
 
-! Reddit ai slop, and clutter
+! Reddit ai rubbish, and clutter
 www.reddit.com## #answers-suggested-queries
 www.reddit.com## faceplate-tracker[source="xpromo"]
 
-! Docker ai slop
+! Docker ai rubbish
 docs.docker.com## button[marlin-action="ask-gordon-button"]
 docs.docker.com## header button[aria-label^="Ask Gordon"]
 docs.docker.com## main nav li:has-text(AI and agents):upward(.navbar-group)
 docs.docker.com## main section:has(input[placeholder^="Ask anything about Docker and get instant answers"])
-
-! Misc web ai slop
-docs.avaloniaui.net## nav button[aria-label^="Ask AI"]
+docs.docker.com## .ask-dock
+hub.docker.com## #minimal-search-gordon-ask
 
 ! Redundant OpenSSL docs navbar links
 docs.openssl.org## li.md-nav__item > a[href="https://docs.openssl.org/master/man1/openssl-cmds"]:upward(li)
 
-! Random other stuff I don't use / that shouldn't be there.
-www.strava.com##ul.user-nav a.btn:has-text(Give a Gift):upward(li)
+! slop merchants listed in "trusted by" and "sponsored". eww.
+vite.dev## .VPDocAside .VPDocAsideSponsors
+vite.dev## .wrapper:has(img[src^="https://sponsors.vite.dev"])
+vite.dev## .wrapper:has(img[src^="/trusted-by/"])
+vite.dev## .wrapper:has-text(Trusted by the world):has-text(s best software teams)
 
-!!! "Archived" rules for websites I don't use anymore.
-
-! ! Twitter blue
-! twitter.com##aside[aria-label="Get Verified"][role="complementary"]:upward(div)
-! twitter.com##a[href="/i/verified-choose"]
-! twitter.com##a[href="/i/verified-orgs-signup"]
-! twitter.com##a[href="/i/premium_sign_up"]
-! twitter.com##aside:has-text('Subscribe to Premium')
-! twitter.com##a[href="/jobs"]
-! twitter.com##main div[data-testid="sidebarColumn"] aside[aria-label="Expiring soon!"]:upward(div)
-! x.com##aside[aria-label="Get Verified"][role="complementary"]:upward(div)
-! x.com##a[href="/i/verified-choose"]
-! x.com##a[href="/i/verified-orgs-signup"]
-! x.com##a[href="/i/premium_sign_up"]
-! x.com##aside:has-text('Subscribe to Premium')
-! x.com##a[href="/jobs"]
-! x.com##main div[data-testid="sidebarColumn"] aside[aria-label="Expiring soon!"]:upward(div)
-!
-! ! Twitter events
-! twitter.com##[data-testid="eventHero"][role="link"]
-! x.com##[data-testid="eventHero"][role="link"]
-!
-! ! Twitter AI slop
-! twitter.com##a[href="/i/grok"]
-! x.com##a[href="/i/grok"]
+! stupid sudo sandwich logo
+www.sudo.ws## img[src*="sandwich-logo"]

@@ -13,6 +13,8 @@
 @1*://*.mssqltips.com/*
 @1*://*.superuser.com/*
 @1*://*.stackexchange.com/*
+@1*://*.askubuntu.com/*
+@1*://*.stackoverflow.com/*
 
 # Assorted blocks
 *://*.linkedin.com/*
@@ -72,9 +74,26 @@
 *://*.x.com/*
 *://*.wisechecker.com/*
 *://*.ladybird.org/*
+*://*.env.dev/*
+*://*.envtools.dev/*
+*://*.zustand.site/*
+*://*.webdevtutor.net/*
+*://*.namastedev.com/*
+*://*.codewithnodejs.com/*
+*://*.sjhannah.com/*
+*://*.louisabraham.github.io/*
+*://*.github.com/louisabraham/*
+*://*.digitalocean.com/*
+*://*.dir.md/*
+*://*.wslcontainers.com/*
+*://*.rubyonrails.org/*
+*://*.powertoy.net/*
+*://*.powershelltips.com/*
+*://*.claude.com/*
 
-# News corp, murdoch media and other shamelessly biased/conservative/generally shit news sites
+# News corp, murdoch media, conservative shit
 *://*.news.com.au/*
+*://*.news24.com.au/*
 *://*.theaustralian.com.au/*
 *://*.dailytelegraph.com.au/*
 *://*.heraldsun.com.au/*
@@ -84,5 +103,4 @@
 *://*.ntnews.com.au/*
 *://*.nypost.com/*
 *://*.foxnews.com/*
-*://*.cnn.com/*
 *://*.washingtonpost.com/*
