@@ -1,0 +1,38 @@
+{
+	"hmm: Comment: JS/TS/C#": {
+		"scope": "javascript, typescript, csharp",
+		"prefix": "hmmc",
+		"body": [
+			"// hmm: TODO: $0"
+		]
+	},
+	"hmm: Comment: PowerShell": {
+		"scope": "powershell",
+		"prefix": "hmmc",
+		"body": [
+			"# hmm: TODO: $0"
+		]
+	},
+
+	"hmm: Log: JS/TS": {
+		"scope": "javascript, javascriptreact, typescript, typescriptreact",
+		"prefix": "hmm",
+		"body": [
+			"console.log('<hmm>', '$0')"
+		]
+	},
+	"hmm: Log: C#": {
+		"scope": "csharp",
+		"prefix": "hmm",
+		"body": [
+			"Console.WriteLine($\"<hmm> $0\")"
+		]
+	},
+	"hmm: Log: PowerShell": {
+		"scope": "powershell",
+		"prefix": "hmm",
+		"body": [
+			"\"<hmm> $0\""
+		]
+	}
+}
