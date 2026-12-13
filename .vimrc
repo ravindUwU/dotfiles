@@ -1,0 +1,9 @@
+set encoding=utf-8
+set fileencoding=utf-8
+set emoji
+set hlsearch
+set number
+set relativenumber
+set ignorecase
+set tabstop=4
+syntax on
